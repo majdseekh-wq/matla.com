@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://majdseekh-wq.github.io/matla.com/sitemap.xml
+Sitemap: https://m39sa.com/sitemap.xml
