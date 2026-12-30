@@ -999,5 +999,5 @@ langBtn.addEventListener("click", function(){
   applyLang(document.documentElement.lang === "en" ? "ar" : "en");
 });
 </script>
-</body>
+<script>if(new URLSearchParams(location.search).get("lang")==="en"){window.addEventListener("load",function(){var b=document.getElementById("langBtn");if(b&&document.documentElement.lang!=="en")b.click();});}</script></body>
 </html>
