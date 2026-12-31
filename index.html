@@ -541,6 +541,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--muted);
   </div>
 </section>
 
+<section class="mid-video" style="position:relative;overflow:hidden"><video muted loop playsinline preload="none" data-src="media/showreel.mp4" style="width:100%;height:340px;object-fit:cover;display:block;opacity:.85"></video><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(18,18,20,.35)"><p style="font-size:1.6rem;font-weight:800;text-align:center;padding:0 20px">شغلنا بيحكي عنا... شوفه بعينك</p></div></section>
 <section class="sec" id="packages" aria-labelledby="pack-h">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -975,5 +976,12 @@ langBtn.addEventListener("click", function(){
   applyLang(document.documentElement.lang === "en" ? "ar" : "en");
 });
 </script>
-<script>if(new URLSearchParams(location.search).get("lang")==="en"){window.addEventListener("load",function(){var b=document.getElementById("langBtn");if(b&&document.documentElement.lang!=="en")b.click();});}</script><script>(function(){var g=document.getElementById("svcGrid");if(!g)return;var cards=g.querySelectorAll("article.svc");if(cards.length<=3)return;for(var i=3;i<cards.length;i++)cards[i].style.display="none";var b=document.createElement("button");b.className="btn ghost";b.textContent="للمزيد من الخدمات";b.style.cssText="display:block;margin:22px auto 0;cursor:pointer";var open=false;b.onclick=function(){open=!open;for(var i=3;i<cards.length;i++)cards[i].style.display=open?"":"none";b.textContent=open?"إخفاء الخدمات الإضافية":"للمزيد من الخدمات";};g.parentNode.insertBefore(b,g.nextSibling);})();</script></body>
+<script>if(new URLSearchParams(location.search).get("lang")==="en"){window.addEventListener("load",function(){var b=document.getElementById("langBtn");if(b&&document.documentElement.lang!=="en")b.click();});}</script><script>(function(){var g=document.getElementById("svcGrid");if(!g)return;var cards=g.querySelectorAll("article.svc");if(cards.length<=3)return;for(var i=3;i<cards.length;i++)cards[i].style.display="none";var b=document.createElement("button");b.className="btn ghost";b.textContent="للمزيد من الخدمات";b.style.cssText="display:block;margin:22px auto 0;cursor:pointer";var open=false;b.onclick=function(){open=!open;for(var i=3;i<cards.length;i++)cards[i].style.display=open?"":"none";b.textContent=open?"إخفاء الخدمات الإضافية":"للمزيد من الخدمات";};g.parentNode.insertBefore(b,g.nextSibling);})();</script><style>@keyframes m39blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}.brand img,.logo-big{animation:m39blink 5s infinite;transform-origin:center}</style>
+<script>(function(){
+var v=document.querySelector(".mid-video video");
+if(v&&"IntersectionObserver" in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(function(){});}else v.pause();});},{threshold:.25}).observe(v);}
+function count(el){var t=parseInt(el.textContent.replace(/[^0-9]/g,""),10);if(!t)return;var s=el.textContent.replace(/[0-9,]/g,"");var start=null;function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/1200,1);el.textContent=Math.round(t*p).toLocaleString("en")+s;if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){count(x.target);io.unobserve(x.target);}});},{threshold:.5});
+document.querySelectorAll(".seal.num").forEach(function(el){io.observe(el);});}
+})();</script></body>
 </html>
