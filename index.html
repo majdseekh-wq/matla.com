@@ -983,5 +983,5 @@ if(v&&"IntersectionObserver" in window){new IntersectionObserver(function(e){e.f
 function count(el){var t=parseInt(el.textContent.replace(/[^0-9]/g,""),10);if(!t)return;var s=el.textContent.replace(/[0-9,]/g,"");var start=null;function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/1200,1);el.textContent=Math.round(t*p).toLocaleString("en")+s;if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){count(x.target);io.unobserve(x.target);}});},{threshold:.5});
 document.querySelectorAll(".seal.num").forEach(function(el){io.observe(el);});}
-})();</script></body>
+})();</script><style>.hero-points a{transition:transform .25s ease,background .25s ease,border-color .25s ease}.hero-points a:hover{transform:translateY(-2px);background:rgba(125,150,35,.25);border-color:var(--olive-bright)}</style></body>
 </html>
