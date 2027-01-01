@@ -614,7 +614,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--muted);
       <h2 id="guarantee-h">الضمان الذهبي</h2>
       <p>واثقين بشغلنا لدرجة إننا نتحمل المخاطرة عنك: اشترك معنا، وإذا <b>ما حصل فرق حقيقي بعد الشهر الثالث</b>، نرجع لك <b>50% من قيمة اشتراكك</b> معنا. انت جرّب، ونحنا نتحمل النتيجة.</p>
       <a class="btn" data-wa="مرحباً M39، أبغى أبدأ معكم مع الضمان الذهبي" href="https://wa.me/966566909707" target="_blank" rel="noopener noreferrer">ابدأ بالضمان الذهبي</a>
-      <p class="terms"></p><p style="text-align:center"><a href="terms.html" style="text-decoration:underline;text-underline-offset:4px;color:inherit">تُطبَّق الشروط والأحكام</a></p></div>
+      <p class="terms"></p><p style="text-align:center"><a id="termsLink" href="terms.html" style="text-decoration:underline;text-underline-offset:4px;color:inherit">تُطبَّق الشروط والأحكام</a></p></div>
   </div>
 </section>
 
@@ -969,6 +969,7 @@ function applyLang(lang){
   document.title = en ? EN[arTitle] : arTitle;
   if(metaDesc) metaDesc.setAttribute("content", en ? enDesc : arDesc);
   langBtn.textContent = en ? "العربية" : "English";
+  var tl=document.getElementById("termsLink"); if(tl) tl.href = en ? "terms.html?lang=en" : "terms.html";
   langBtn.setAttribute("aria-label", en ? "التبديل إلى العربية" : "Switch to English");
   workVideos.forEach(setSoundBtn);
 }
